@@ -1,0 +1,10 @@
+[
+  {"id": "ORD-5001", "customer": "Amaka", "phone": "08031234567", "status": "shipped", "tracking": "GIG-77120", "notified": false},
+  {"id": "ORD-5002", "customer": "Bayo", "phone": "+2348059876543", "status": "pending", "tracking": "", "notified": false},
+  {"id": "ORD-5003", "customer": "Chioma", "phone": "07012345678", "status": "shipped", "tracking": "DHL-55031", "notified": true},
+  {"id": "ORD-5004", "customer": "Danjuma", "phone": "09087654321", "status": "shipped", "tracking": "KWK-20915", "notified": false},
+  {"id": "ORD-5005", "customer": "Efe", "phone": "08111222333", "status": "delivered", "tracking": "GIG-77002", "notified": true},
+  {"id": "ORD-5006", "customer": "Funmi", "phone": "+2348123456780", "status": "shipped", "tracking": "SBX-31417", "notified": false},
+  {"id": "ORD-5007", "customer": "Garba", "phone": "08024681357", "status": "cancelled", "tracking": "", "notified": false},
+  {"id": "ORD-5008", "customer": "Hauwa", "phone": "07069988776", "status": "shipped", "tracking": "GIG-77181", "notified": false}
+]

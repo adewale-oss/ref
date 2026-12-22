@@ -1,0 +1,9 @@
+[
+  {"drug": "Paracetamol 500mg", "qty": 35, "reorder_level": 50, "expiry": "2028-01-31", "unit_cost": "180"},
+  {"drug": "Amoxicillin 500mg", "qty": 60, "reorder_level": 20, "expiry": "2027-03-15", "unit_cost": "1600"},
+  {"drug": "Vitamin C 1000mg", "qty": 12, "reorder_level": 15, "expiry": "2027-02-28", "unit_cost": "700"},
+  {"drug": "Artemether/Lumefantrine", "qty": 40, "reorder_level": 25, "expiry": "2027-09-30", "unit_cost": "2400"},
+  {"drug": "ORS sachet", "qty": 100, "reorder_level": 40, "expiry": "2027-01-31", "unit_cost": "120"},
+  {"drug": "Metformin 500mg", "qty": 18, "reorder_level": 18, "expiry": "2028-06-30", "unit_cost": "1100"},
+  {"drug": "Ibuprofen 400mg", "qty": 70, "reorder_level": 30, "expiry": "2027-05-31", "unit_cost": "400"}
+]

@@ -1,0 +1,23 @@
+[
+  {"model": "library.book", "pk": 1, "fields": {"title": "Things Fall Apart"}},
+  {"model": "library.book", "pk": 2, "fields": {"title": "Half of a Yellow Sun"}},
+  {"model": "library.book", "pk": 3, "fields": {"title": "The Famished Road"}},
+  {"model": "library.book", "pk": 4, "fields": {"title": "Purple Hibiscus"}},
+  {"model": "library.book", "pk": 5, "fields": {"title": "Arrow of God"}},
+  {"model": "library.book", "pk": 6, "fields": {"title": "Stay With Me"}},
+  {"model": "library.member", "pk": 1, "fields": {"name": "Ada Okoro"}},
+  {"model": "library.member", "pk": 2, "fields": {"name": "Yusuf Bello"}},
+  {"model": "library.member", "pk": 3, "fields": {"name": "Temi Adeola"}},
+  {"model": "library.member", "pk": 4, "fields": {"name": "Nnamdi Kalu"}},
+  {"model": "library.member", "pk": 5, "fields": {"name": "Zara Ahmed"}},
+  {"model": "library.loan", "pk": 1, "fields": {"book": 1, "member": 1, "borrowed": "2026-11-02", "due": "2026-11-16", "returned": null}},
+  {"model": "library.loan", "pk": 2, "fields": {"book": 2, "member": 2, "borrowed": "2026-11-20", "due": "2026-12-04", "returned": "2026-12-03"}},
+  {"model": "library.loan", "pk": 3, "fields": {"book": 3, "member": 3, "borrowed": "2026-12-01", "due": "2026-12-15", "returned": null}},
+  {"model": "library.loan", "pk": 4, "fields": {"book": 4, "member": 4, "borrowed": "2026-12-20", "due": "2027-01-03", "returned": null}},
+  {"model": "library.loan", "pk": 5, "fields": {"book": 5, "member": 5, "borrowed": "2026-12-28", "due": "2027-01-11", "returned": null}},
+  {"model": "library.loan", "pk": 6, "fields": {"book": 6, "member": 1, "borrowed": "2026-10-01", "due": "2026-10-15", "returned": null}},
+  {"model": "library.loan", "pk": 7, "fields": {"book": 1, "member": 3, "borrowed": "2026-12-10", "due": "2026-12-24", "returned": "2027-01-02"}},
+  {"model": "library.loan", "pk": 8, "fields": {"book": 2, "member": 4, "borrowed": "2026-12-22", "due": "2027-01-05", "returned": null}},
+  {"model": "library.loan", "pk": 9, "fields": {"book": 3, "member": 5, "borrowed": "2027-01-02", "due": "2027-01-16", "returned": null}},
+  {"model": "library.loan", "pk": 10, "fields": {"book": 5, "member": 2, "borrowed": "2026-12-15", "due": "2026-12-29", "returned": null}}
+]

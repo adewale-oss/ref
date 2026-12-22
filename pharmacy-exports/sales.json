@@ -1,0 +1,11 @@
+[
+  {"drug": "Paracetamol 500mg", "qty": 40, "unit_price": "300"},
+  {"drug": "Amoxicillin 500mg", "qty": 12, "unit_price": "2500"},
+  {"drug": "Vitamin C 1000mg", "qty": 18, "unit_price": "1200"},
+  {"drug": "Paracetamol 500mg", "qty": 25, "unit_price": "300"},
+  {"drug": "Artemether/Lumefantrine", "qty": 9, "unit_price": "3500"},
+  {"drug": "ORS sachet", "qty": 30, "unit_price": "250"},
+  {"drug": "Amoxicillin 500mg", "qty": 5, "unit_price": "2500"},
+  {"drug": "Metformin 500mg", "qty": 14, "unit_price": "1800"},
+  {"drug": "ORS sachet", "qty": 20, "unit_price": "250"}
+]

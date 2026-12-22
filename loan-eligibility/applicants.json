@@ -1,0 +1,10 @@
+[
+  {"name": "Kemi Adebayo", "age": 34, "bvn_verified": true, "monthly_income": 450000, "existing_debt": 90000, "requested": 1500000},
+  {"name": "Sani Musa", "age": 19, "bvn_verified": true, "monthly_income": 60000, "existing_debt": 0, "requested": 200000},
+  {"name": "Ifeoma Nwosu", "age": 41, "bvn_verified": false, "monthly_income": 300000, "existing_debt": 50000, "requested": 900000},
+  {"name": "Gbenga Ola", "age": 29, "bvn_verified": true, "monthly_income": 75000, "existing_debt": 10000, "requested": 300000},
+  {"name": "Zainab Bello", "age": 52, "bvn_verified": true, "monthly_income": 600000, "existing_debt": 300000, "requested": 1000000},
+  {"name": "Emeka Obi", "age": 37, "bvn_verified": true, "monthly_income": 200000, "existing_debt": 40000, "requested": 1500000},
+  {"name": "Aisha Garba", "age": 63, "bvn_verified": true, "monthly_income": 500000, "existing_debt": 0, "requested": 500000},
+  {"name": "Tolu Ajayi", "age": 25, "bvn_verified": true, "monthly_income": 180000, "existing_debt": 72000, "requested": 1080000}
+]

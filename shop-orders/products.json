@@ -1,0 +1,6 @@
+[
+  {"model": "orders.product", "pk": 1, "fields": {"name": "Rice 50kg", "price": "72000.00", "stock": 12}},
+  {"model": "orders.product", "pk": 2, "fields": {"name": "Vegetable oil 5L", "price": "14500.00", "stock": 30}},
+  {"model": "orders.product", "pk": 3, "fields": {"name": "Semovita 10kg", "price": "16800.00", "stock": 4}},
+  {"model": "orders.product", "pk": 4, "fields": {"name": "Tomato paste (carton)", "price": "21000.00", "stock": 0}}
+]

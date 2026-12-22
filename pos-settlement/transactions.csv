@@ -1,0 +1,17 @@
+terminal,channel,amount
+POS-01,card,20000
+POS-01,transfer,9500
+POS-01,cash,4000
+POS-02,card,350000
+POS-02,ussd,1500
+POS-02,transfer,45000
+POS-03,CARD,12500.50
+POS-03,ussd,2500
+POS-03,bank,7000
+POS-01,ussd,500
+POS-04,card,500000
+POS-04,transfer,10000
+POS-04,cash,15000
+POS-02,card,8000
+POS-03,transfer,2500
+POS-04,ussd,30000

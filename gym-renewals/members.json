@@ -1,0 +1,12 @@
+[
+  {"name": "Bola Adeyemi", "plan": "monthly", "expires": "2026-11-20"},
+  {"name": "Chidi Okeke", "plan": "annual", "expires": "2027-06-30"},
+  {"name": "Fatima Yusuf", "plan": "quarterly", "expires": "2026-12-26"},
+  {"name": "Dayo Ogun", "plan": "monthly", "expires": "2026-12-19"},
+  {"name": "Grace Etim", "plan": "quarterly", "expires": "2027-02-14"},
+  {"name": "Hassan Lawal", "plan": "monthly", "expires": "2026-12-30"},
+  {"name": "Ijeoma Uche", "plan": "annual", "expires": "2026-12-10"},
+  {"name": "Jide Martins", "plan": "monthly", "expires": "2027-01-05"},
+  {"name": "Kike Alabi", "plan": "quarterly", "expires": "2026-12-23"},
+  {"name": "Lanre Shittu", "plan": "monthly", "expires": "2027-01-20"}
+]
